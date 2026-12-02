@@ -1,0 +1,18 @@
+{
+  "name": "Esmeringhoy Voice Room",
+  "short_name": "Esmeringhoy",
+  "description": "Esmeringhoy Voice Room \u2014 Social Voice Chat, Couple (CP), Family, Gifts & Rides",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0a1d",
+  "theme_color": "#0d0a1d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-512.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
